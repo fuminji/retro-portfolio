@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>★彡 WeLcOmE 2 My SiTe 彡★ - Y2K Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=VT323&family=Silkscreen&family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Cursor trail container -->
+    <div id="cursor-trail"></div>
+
+    <!-- Floating stickers and decorations -->
+    <div class="sticker sticker-star" style="top: 5%; left: 8%;">✦</div>
+    <div class="sticker sticker-heart" style="top: 15%; right: 12%;">♡</div>
+    <div class="sticker sticker-star spinning" style="top: 45%; left: 3%;">★</div>
+    <div class="sticker sticker-flower" style="bottom: 20%; right: 5%;">✿</div>
+    <div class="sticker sticker-sparkle" style="top: 70%; left: 6%;">✧</div>
+    <div class="sticker sticker-heart" style="bottom: 10%; left: 15%;">❤</div>
+    <div class="sticker sticker-star" style="top: 30%; right: 4%;">☆</div>
+    <div class="sticker doodle-squiggle" style="top: 8%; left: 45%;"></div>
+    <div class="sticker doodle-arrow" style="bottom: 35%; right: 8%;"></div>
+
+    <!-- Glitter effects -->
+    <div class="glitter-container">
+        <div class="glitter" style="--delay: 0s; --x: 10%; --y: 20%;"></div>
+        <div class="glitter" style="--delay: 0.5s; --x: 85%; --y: 15%;"></div>
+        <div class="glitter" style="--delay: 1s; --x: 25%; --y: 80%;"></div>
+        <div class="glitter" style="--delay: 1.5s; --x: 70%; --y: 60%;"></div>
+        <div class="glitter" style="--delay: 2s; --x: 50%; --y: 30%;"></div>
+        <div class="glitter" style="--delay: 0.3s; --x: 90%; --y: 75%;"></div>
+        <div class="glitter" style="--delay: 0.8s; --x: 15%; --y: 55%;"></div>
+        <div class="glitter" style="--delay: 1.3s; --x: 60%; --y: 10%;"></div>
+    </div>
+
+    <!-- Main desktop area -->
+    <div class="desktop">
+        <!-- Taskbar -->
+        <div class="taskbar">
+            <div class="start-btn">
+                <span class="start-icon">⊞</span>
+                <span>StArT</span>
+            </div>
+            <div class="taskbar-items">
+                <div class="taskbar-item active">📁 My Portfolio</div>
+                <div class="taskbar-item">💬 Guestbook</div>
+            </div>
+            <div class="system-tray">
+                <span class="tray-icon">🔊</span>
+                <span class="tray-icon">🌐</span>
+                <span class="clock" id="clock">12:00 AM</span>
+            </div>
+        </div>
+
+        <!-- Desktop Icons -->
+        <div class="desktop-icons">
+            <div class="desktop-icon" data-window="about">
+                <div class="icon-img">👤</div>
+                <span>About Me.exe</span>
+            </div>
+            <div class="desktop-icon" data-window="projects">
+                <div class="icon-img">📂</div>
+                <span>My Projects</span>
+            </div>
+            <div class="desktop-icon" data-window="gallery">
+                <div class="icon-img">🖼️</div>
+                <span>Gallery.jpg</span>
+            </div>
+            <div class="desktop-icon" data-window="guestbook">
+                <div class="icon-img">📝</div>
+                <span>Sign Guestbook</span>
+            </div>
+            <div class="desktop-icon" data-window="links">
+                <div class="icon-img">🔗</div>
+                <span>Cool Links</span>
+            </div>
+            <div class="desktop-icon" data-window="music">
+                <div class="icon-img">🎵</div>
+                <span>My Playlist</span>
+            </div>
+        </div>
+
+        <!-- Welcome marquee -->
+        <div class="marquee-container">
+            <div class="marquee">
+                <span>★彡 WeLcOmE tO mY sItE!!! 彡★ --- Under Construction --- Best viewed in 800x600 --- You are visitor #<span id="visitor-count">000847</span> --- Don't forget to sign my guestbook!!! --- ★彡 Made with ♥ and lots of glitter 彡★ ---</span>
+            </div>
+        </div>
+
+        <!-- Windows -->
+        <!-- About Me Window -->
+        <div class="window" id="window-about" style="top: 80px; left: 100px; z-index: 10;">
+            <div class="window-header">
+                <div class="window-title">
+                    <span class="window-icon">👤</span>
+                    <span>About_Me.exe</span>
+                </div>
+                <div class="window-controls">
+                    <button class="win-btn minimize">_</button>
+                    <button class="win-btn maximize">□</button>
+                    <button class="win-btn close">×</button>
+                </div>
+            </div>
+            <div class="window-toolbar">
+                <span>File</span>
+                <span>Edit</span>
+                <span>View</span>
+                <span>Help</span>
+            </div>
+            <div class="window-content about-content">
+                <div class="cutout-photo">
+                    <div class="photo-frame rainbow-border">
+                        <div class="avatar-placeholder">
+                            <span>📸</span>
+                            <div class="photo-text">ur pic here!</div>
+                        </div>
+                    </div>
+                    <div class="photo-stickers">
+                        <span class="mini-sticker">⭐</span>
+                        <span class="mini-sticker">💖</span>
+                        <span class="mini-sticker">✨</span>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h2 class="glitter-text">~*HeY tHeRe!!*~</h2>
+                    <div class="info-box">
+                        <p><span class="label">NaMe:</span> [Your Name Here]</p>
+                        <p><span class="label">AgE:</span> Forever Young lol</p>
+                        <p><span class="label">LoCaTiOn:</span> The Internet 🌐</p>
+                        <p><span class="label">StAtUs:</span> <span class="blink">Online!!</span></p>
+                    </div>
+                    <div class="bio-section">
+                        <h3>♡ AbOuT mE ♡</h3>
+                        <p>Welcome 2 my corner of the web!! 🌟 I'm a creative soul who loves making cool stuff on the computer!! I build websites, make art, and drink way 2 much coffee ☕</p>
+                    </div>
+                    <div class="interests">
+                        <h3>★ My InTeReStS ★</h3>
+                        <div class="interest-tags">
+                            <span class="tag">💻 Coding</span>
+                            <span class="tag">🎨 Design</span>
+                            <span class="tag">🎮 Gaming</span>
+                            <span class="tag">📷 Photography</span>
+                            <span class="tag">🎵 Music</span>
+                            <span class="tag">☕ Coffee</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Projects Window -->
+        <div class="window" id="window-projects" style="top: 120px; left: 350px; z-index: 9; display: none;">
+            <div class="window-header">
+                <div class="window-title">
+                    <span class="window-icon">📂</span>
+                    <span>C:\Projects\</span>
+                </div>
+                <div class="window-controls">
+                    <button class="win-btn minimize">_</button>
+                    <button class="win-btn maximize">□</button>
+                    <button class="win-btn close">×</button>
+                </div>
+            </div>
+            <div class="window-toolbar">
+                <span>File</span>
+                <span>Edit</span>
+                <span>View</span>
+                <span>Favorites</span>
+            </div>
+            <div class="window-address-bar">
+                <span>Address:</span>
+                <div class="address-input">C:\Users\Me\Projects\</div>
+            </div>
+            <div class="window-content projects-content">
+                <div class="folder-grid">
+                    <div class="project-card">
+                        <div class="project-icon">🌐</div>
+                        <div class="project-info">
+                            <h4>Cool Website v2.0</h4>
+                            <p>A super rad website with lots of blinky things!!</p>
+                            <div class="project-tags">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JS</span>
+                            </div>
+                            <div class="project-status">
+                                <span class="status-badge wip">🚧 WIP</span>
+                            </div>
+                        </div>
+                        <div class="project-sticker">NEW!</div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-icon">🎮</div>
+                        <div class="project-info">
+                            <h4>Pixel Game</h4>
+                            <p>Retro-style game made w/ love and pixels!</p>
+                            <div class="project-tags">
+                                <span>JavaScript</span>
+                                <span>Canvas</span>
+                            </div>
+                            <div class="project-status">
+                                <span class="status-badge done">✓ Done</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-icon">🤖</div>
+                        <div class="project-info">
+                            <h4>Chat Bot 3000</h4>
+                            <p>An AI buddy that talks back!! So cool!!</p>
+                            <div class="project-tags">
+                                <span>Python</span>
+                                <span>AI</span>
+                            </div>
+                            <div class="project-status">
+                                <span class="status-badge wip">🚧 WIP</span>
+                            </div>
+                        </div>
+                        <div class="project-sticker hot">HOT!</div>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-icon">📱</div>
+                        <div class="project-info">
+                            <h4>Mobile App</h4>
+                            <p>An app for ur phone!! Revolutionary!!</p>
+                            <div class="project-tags">
+                                <span>React</span>
+                                <span>Native</span>
+                            </div>
+                            <div class="project-status">
+                                <span class="status-badge done">✓ Done</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Gallery Window -->
+        <div class="window" id="window-gallery" style="top: 150px; left: 200px; z-index: 8; display: none;">
+            <div class="window-header">
+                <div class="window-title">
+                    <span class="window-icon">🖼️</span>
+                    <span>My_Gallery.exe</span>
+                </div>
+                <div class="window-controls">
+                    <button class="win-btn minimize">_</button>
+                    <button class="win-btn maximize">□</button>
+                    <button class="win-btn close">×</button>
+                </div>
+            </div>
+            <div class="window-toolbar">
+                <span>File</span>
+                <span>Edit</span>
+                <span>Image</span>
+                <span>Help</span>
+            </div>
+            <div class="window-content gallery-content">
+                <div class="collage-board">
+                    <div class="collage-item polaroid" style="transform: rotate(-5deg);">
+                        <div class="polaroid-img gradient-1">🌅</div>
+                        <div class="polaroid-caption">summer vibes~</div>
+                        <div class="tape tape-1"></div>
+                    </div>
+                    <div class="collage-item polaroid" style="transform: rotate(3deg);">
+                        <div class="polaroid-img gradient-2">🎨</div>
+                        <div class="polaroid-caption">my art!!</div>
+                        <div class="tape tape-2"></div>
+                    </div>
+                    <div class="collage-item polaroid" style="transform: rotate(-2deg);">
+                        <div class="polaroid-img gradient-3">💻</div>
+                        <div class="polaroid-caption">coding time</div>
+                        <div class="tape tape-1"></div>
+                    </div>
+                    <div class="collage-item polaroid" style="transform: rotate(4deg);">
+                        <div class="polaroid-img gradient-4">🌙</div>
+                        <div class="polaroid-caption">late nights</div>
+                        <div class="tape tape-2"></div>
+                    </div>
+                    <div class="collage-item sticker-big">✨</div>
+                    <div class="collage-item sticker-big">🦋</div>
+                    <div class="collage-item polaroid" style="transform: rotate(-3deg);">
+                        <div class="polaroid-img gradient-5">☕</div>
+                        <div class="polaroid-caption">coffee break</div>
+                        <div class="tape tape-1"></div>
+                    </div>
+                    <div class="collage-item polaroid" style="transform: rotate(2deg);">
+                        <div class="polaroid-img gradient-6">🎵</div>
+                        <div class="polaroid-caption">jamming</div>
+                        <div class="tape tape-2"></div>
+                    </div>
+                </div>
+                <div class="gallery-doodles">
+                    <svg class="doodle-heart" viewBox="0 0 100 100">
+                        <path d="M50 88 L12 50 Q0 35 15 20 Q30 5 50 25 Q70 5 85 20 Q100 35 88 50 Z" fill="none" stroke="#ff69b4" stroke-width="3"/>
+                    </svg>
+                    <svg class="doodle-star" viewBox="0 0 100 100">
+                        <polygon points="50,5 61,40 98,40 68,62 79,97 50,75 21,97 32,62 2,40 39,40" fill="none" stroke="#ffff00" stroke-width="2"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+
+        <!-- Guestbook Window -->
+        <div class="window" id="window-guestbook" style="top: 100px; left: 450px; z-index: 7; display: none;">
+            <div class="window-header">
+                <div class="window-title">
+                    <span class="window-icon">📝</span>
+                    <span>Guestbook!!!</span>
+                </div>
+                <div class="window-controls">
+                    <button class="win-btn minimize">_</button>
+                    <button class="win-btn maximize">□</button>
+                    <button class="win-btn close">×</button>
+                </div>
+            </div>
+            <div class="window-content guestbook-content">
+                <div class="guestbook-header">
+                    <h2>📖 Sign My Guestbook!! 📖</h2>
+                    <p>Leave a message & make my day!!</p>
+                </div>
+                <div class="guestbook-entries">
+                    <div class="gb-entry">
+                        <div class="gb-avatar">🐱</div>
+                        <div class="gb-text">
+                            <div class="gb-name">CoolKid2000</div>
+                            <div class="gb-date">01/15/2025</div>
+                            <p>OMG ur site is SO cool!!! I luv all the sparkles!! ✨✨</p>
+                        </div>
+                    </div>
+                    <div class="gb-entry">
+                        <div class="gb-avatar">🎮</div>
+                        <div class="gb-text">
+                            <div class="gb-name">xX_GamerGirl_Xx</div>
+                            <div class="gb-date">01/10/2025</div>
+                            <p>found ur site thru a webring!! so nostalgic i luv it 💕</p>
+                        </div>
+                    </div>
+                    <div class="gb-entry">
+                        <div class="gb-avatar">🌟</div>
+                        <div class="gb-text">
+                            <div class="gb-name">StarryNight99</div>
+                            <div class="gb-date">01/05/2025</div>
+                            <p>This brings back SO many memories!! Keep being awesome!!</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="guestbook-form">
+                    <input type="text" placeholder="ur name..." class="gb-input">
+                    <textarea placeholder="leave a message!!" class="gb-textarea"></textarea>
+                    <button type="submit" class="gb-submit">✉️ Sign!!</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Cool Links Window -->
+        <div class="window" id="window-links" style="top: 180px; left: 150px; z-index: 6; display: none;">
+            <div class="window-header">
+                <div class="window-title">
+                    <span class="window-icon">🔗</span>
+                    <span>Cool_Links.url</span>
+                </div>
+                <div class="window-controls">
+                    <button class="win-btn minimize">_</button>
+                    <button class="win-btn maximize">□</button>
+                    <button class="win-btn close">×</button>
+                </div>
+            </div>
+            <div class="window-content links-content">
+                <h2>🌐 My Fave Sites!! 🌐</h2>
+                <div class="links-grid">
+                    <a href="#" class="link-button">
+                        <span class="link-icon">🎨</span>
+                        <span>DeviantArt</span>
+                    </a>
+                    <a href="#" class="link-button">
+                        <span class="link-icon">📺</span>
+                        <span>YouTube</span>
+                    </a>
+                    <a href="#" class="link-button">
+                        <span class="link-icon">💻</span>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="#" class="link-button">
+                        <span class="link-icon">🐦</span>
+                        <span>Twitter</span>
+                    </a>
+                    <a href="#" class="link-button">
+                        <span class="link-icon">📷</span>
+                        <span>Instagram</span>
+                    </a>
+                    <a href="#" class="link-button">
+                        <span class="link-icon">🎵</span>
+                        <span>Spotify</span>
+                    </a>
+                </div>
+                <div class="webrings">
+                    <h3>⛓️ Webrings ⛓️</h3>
+                    <div class="webring-nav">
+                        <button>← Prev</button>
+                        <span class="webring-name">✨ Retro Web Ring ✨</span>
+                        <button>Next →</button>
+                    </div>
+                </div>
+                <div class="buttons-collection">
+                    <h3>88x31 Buttons!!</h3>
+                    <div class="mini-buttons">
+                        <div class="btn-88x31 btn-html">HTML</div>
+                        <div class="btn-88x31 btn-css">CSS</div>
+                        <div class="btn-88x31 btn-js">JavaScript</div>
+                        <div class="btn-88x31 btn-made">Made with ♥</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Music Player Window -->
+        <div class="window window-small" id="window-music" style="top: 250px; left: 500px; z-index: 5; display: none;">
+            <div class="window-header">
+                <div class="window-title">
+                    <span class="window-icon">🎵</span>
+                    <span>WinAmp.exe</span>
+                </div>
+                <div class="window-controls">
+                    <button class="win-btn minimize">_</button>
+                    <button class="win-btn maximize">□</button>
+                    <button class="win-btn close">×</button>
+                </div>
+            </div>
+            <div class="window-content music-content">
+                <div class="music-display">
+                    <div class="music-visualizer">
+                        <div class="bar"></div>
+                        <div class="bar"></div>
+                        <div class="bar"></div>
+                        <div class="bar"></div>
+                        <div class="bar"></div>
+                        <div class="bar"></div>
+                        <div class="bar"></div>
+                        <div class="bar"></div>
+                        <div class="bar"></div>
+                        <div class="bar"></div>
+                    </div>
+                    <div class="now-playing">
+                        <span class="song-title">♫ Sandstorm - Darude ♫</span>
+                    </div>
+                </div>
+                <div class="music-controls">
+                    <button class="music-btn">⏮</button>
+                    <button class="music-btn play-btn">▶</button>
+                    <button class="music-btn">⏭</button>
+                    <button class="music-btn">🔀</button>
+                    <button class="music-btn">🔁</button>
+                </div>
+                <div class="music-progress">
+                    <div class="progress-bar">
+                        <div class="progress-fill"></div>
+                    </div>
+                    <div class="time-display">
+                        <span>1:23</span>
+                        <span>3:45</span>
+                    </div>
+                </div>
+                <div class="playlist">
+                    <div class="playlist-item active">01. Sandstorm - Darude</div>
+                    <div class="playlist-item">02. Blue (Da Ba Dee) - Eiffel 65</div>
+                    <div class="playlist-item">03. Butterfly - Smile.dk</div>
+                    <div class="playlist-item">04. Better Off Alone - Alice DJ</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Under Construction Sign -->
+        <div class="under-construction">
+            <div class="construction-text">🚧 UNDER CONSTRUCTION 🚧</div>
+            <div class="construction-worker">👷</div>
+        </div>
+
+        <!-- Hit Counter -->
+        <div class="hit-counter">
+            <span>You are visitor #</span>
+            <div class="counter-digits">
+                <span class="digit">0</span>
+                <span class="digit">0</span>
+                <span class="digit">0</span>
+                <span class="digit">8</span>
+                <span class="digit">4</span>
+                <span class="digit">7</span>
+            </div>
+        </div>
+
+        <!-- Made with badge -->
+        <div class="made-with">
+            <span>Made with</span>
+            <span class="heart-beat">♥</span>
+            <span>and ✨ in 2025</span>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
